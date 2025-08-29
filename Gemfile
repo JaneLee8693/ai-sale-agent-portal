@@ -61,7 +61,7 @@ end
 
 gem "langchainrb"
 
-gem "ruby-openai", "~> 8.1"
+gem "ruby-openai", "~> 8.3"
 gem "redcarpet"
 gem "neighbor"
 gem "retryable"
